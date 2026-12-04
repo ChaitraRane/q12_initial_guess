@@ -1,0 +1,26 @@
+[
+  {
+    "guess": "safe",
+    "max_abs_q_difference_from_safe_rad": 0.0,
+    "max_abs_torque_difference_from_safe_Nm": 0.0,
+    "first_iterations": 41,
+    "initial_objective": 8557.548082751233,
+    "success": true
+  },
+  {
+    "guess": "opposite",
+    "max_abs_q_difference_from_safe_rad": 5.856173990181901e-09,
+    "max_abs_torque_difference_from_safe_Nm": 5.486935499288137e-07,
+    "first_iterations": 155,
+    "initial_objective": 8557.54808754876,
+    "success": true
+  },
+  {
+    "guess": "flat",
+    "max_abs_q_difference_from_safe_rad": 2.7325968710023574e-09,
+    "max_abs_torque_difference_from_safe_Nm": 2.560289950603867e-07,
+    "first_iterations": 29,
+    "initial_objective": 8557.548084983731,
+    "success": true
+  }
+]
